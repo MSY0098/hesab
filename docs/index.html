@@ -43,9 +43,9 @@ h1{font-size:1.25rem;font-weight:800;margin:4px 0}
 .row b{font-size:1.05rem}
 .in{color:var(--in)}.out{color:var(--out)}
 form{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin:14px 0;display:grid;gap:10px}
-.seg{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--bd);border-radius:10px;overflow:hidden}
-.seg button{border:0;padding:9px;min-height:44px;background:none;color:var(--mute);font:inherit;cursor:pointer}
-.seg button.on{background:var(--acc);color:var(--accfg);font-weight:600}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.seg button{border:1px solid var(--bd);border-radius:12px;padding:9px;min-height:44px;background:var(--card);color:var(--mute);font:inherit;cursor:pointer}
+.seg button.on{background:var(--acc);color:var(--accfg);font-weight:600;border-color:var(--acc)}
 input,select,textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:10px;min-height:44px}
 ::placeholder{color:var(--mute);opacity:1}
 label,.lbl{display:grid;gap:4px;font-size:.88rem;color:var(--mute)}
@@ -89,8 +89,9 @@ textarea{height:90px;direction:ltr;font-size:.8rem;margin-top:8px}
 <div class="bal"><small>موجودی این ماه (تومان)</small><b id="bal">۰</b></div>
 <div class="row"><div><small>درآمد</small><b class="in" id="inc">۰</b></div><div><small>خرج</small><b class="out" id="exp">۰</b></div></div>
 
+<div class="seg" role="group" aria-label="نوع تراکنش"><button type="button" id="tIn" aria-pressed="false">درآمد</button><button type="button" id="tOut" class="on" aria-pressed="true">خرج</button></div>
+
 <form id="f" novalidate>
-  <div class="seg" role="group" aria-label="نوع تراکنش"><button type="button" id="tOut" class="on" aria-pressed="true">خرج</button><button type="button" id="tIn" aria-pressed="false">درآمد</button></div>
   <label>مبلغ (تومان)<input id="amt" inputmode="numeric" autocomplete="off" aria-describedby="amtErr"></label>
   <div id="amtErr" class="err" role="alert"></div>
   <label>دسته‌بندی<select id="cat"></select></label>
