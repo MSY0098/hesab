@@ -11,20 +11,20 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <style>
-:root{--bg:#f3f5f4;--card:#fff;--ink:#17231f;--mute:#5f6e68;--line:#dfe5e2;--bd:#7f8c86;--in:#16784f;--out:#bf4a1a;--acc:#17231f;--accfg:#fff;
+:root{--bg:#f3f3f3;--card:#ffffff;--ink:#1a1a1a;--mute:#5c5c5c;--line:#e0e0e0;--bd:#8a8a8a;--in:#0f7b3f;--out:#c42b1c;--acc:#0067c0;--accfg:#ffffff;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme]){--bg:#121816;--card:#1b2420;--ink:#e8efec;--mute:#94a39c;--line:#2a3631;--bd:#6f7d77;--in:#4cc491;--out:#f0875a;--acc:#e8efec;--accfg:#121816;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#121816;--card:#1b2420;--ink:#e8efec;--mute:#94a39c;--line:#2a3631;--bd:#6f7d77;--in:#4cc491;--out:#f0875a;--acc:#e8efec;--accfg:#121816;color-scheme:dark}
-:root[data-theme="ocean"]{--bg:#eef4f8;--card:#ffffff;--ink:#10222e;--mute:#4f6472;--line:#d5e1ea;--bd:#73899a;--in:#0d7a5f;--out:#b4411a;--acc:#0f3d5c;--accfg:#ffffff;}
-:root[data-theme="sunset"]{--bg:#fbf1e8;--card:#fffaf5;--ink:#2b1a12;--mute:#6a5144;--line:#ecd9ca;--bd:#957e70;--in:#1a7a4a;--out:#b3361d;--acc:#7a2e12;--accfg:#ffffff;}
-:root[data-theme="rose"]{--bg:#fbeff2;--card:#fff8fa;--ink:#2a1219;--mute:#6b4a54;--line:#efd5dc;--bd:#96737e;--in:#17784f;--out:#b01e3c;--acc:#8c1d40;--accfg:#ffffff;}
-:root[data-theme="sand"]{--bg:#f4efe3;--card:#fffdf7;--ink:#26231a;--mute:#5f5a47;--line:#e3dcc6;--bd:#8a846d;--in:#2f7a2a;--out:#b5471b;--acc:#3d3826;--accfg:#ffffff;}
-:root[data-theme="mint"]{--bg:#eaf6f1;--card:#fbfffd;--ink:#0f2620;--mute:#476459;--line:#cfe6dc;--bd:#759386;--in:#0c7a52;--out:#b0421c;--acc:#0d5c45;--accfg:#ffffff;}
-:root[data-theme="forest"]{--bg:#101a14;--card:#172419;--ink:#e6f2e8;--mute:#9db7a2;--line:#243a2a;--bd:#6f8f76;--in:#5fd08a;--out:#f09060;--acc:#e6f2e8;--accfg:#101a14;color-scheme:dark}
-:root[data-theme="violet"]{--bg:#17121f;--card:#211a2e;--ink:#efe8fb;--mute:#b0a3c9;--line:#30263f;--bd:#81739f;--in:#5fd3a0;--out:#f2906a;--acc:#efe8fb;--accfg:#17121f;color-scheme:dark}
-:root[data-theme="midnight"]{--bg:#0e1624;--card:#152136;--ink:#e4ecfa;--mute:#9fb1cf;--line:#22324d;--bd:#6d82a6;--in:#55d0a0;--out:#f29566;--acc:#e4ecfa;--accfg:#0e1624;color-scheme:dark}
-:root[data-theme="graphite"]{--bg:#1a1b1d;--card:#232426;--ink:#ececec;--mute:#a8a9ab;--line:#333436;--bd:#7b7c7f;--in:#5cc98f;--out:#f0905f;--acc:#ececec;--accfg:#1a1b1d;color-scheme:dark}
-:root[data-theme="amoled"]{--bg:#000000;--card:#0d0d0d;--ink:#f2f2f2;--mute:#a6a6a6;--line:#262626;--bd:#777777;--in:#5ad18f;--out:#f3945f;--acc:#f2f2f2;--accfg:#000000;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme]){--bg:#202020;--card:#2b2b2b;--ink:#ffffff;--mute:#a8a8a8;--line:#3a3a3a;--bd:#8d8d8d;--in:#6ccb5f;--out:#ff9a8f;--acc:#60cdff;--accfg:#101010;color-scheme:dark}}
+:root[data-theme="win-dark"]{--bg:#202020;--card:#2b2b2b;--ink:#ffffff;--mute:#a8a8a8;--line:#3a3a3a;--bd:#8d8d8d;--in:#6ccb5f;--out:#ff9a8f;--acc:#60cdff;--accfg:#101010;color-scheme:dark}
+:root[data-theme="spider"]{--bg:#0c1233;--card:#141c4a;--ink:#f4f6ff;--mute:#adb8ea;--line:#26327a;--bd:#7c8bd0;--in:#55d9a6;--out:#ff8f7e;--acc:#e11d2e;--accfg:#ffffff;color-scheme:dark}
+:root[data-theme="bat"]{--bg:#0b0b0b;--card:#181818;--ink:#f4f4f4;--mute:#b0b0b0;--line:#2a2a2a;--bd:#7a7a7a;--in:#7fdc8f;--out:#ff9060;--acc:#f5c518;--accfg:#111111;color-scheme:dark}
+:root[data-theme="gold"]{--bg:#1c0b0b;--card:#2b1313;--ink:#fff4e0;--mute:#d6b99a;--line:#4a2222;--bd:#a47a5e;--in:#86e08f;--out:#ff9a85;--acc:#f2b705;--accfg:#1c0b0b;color-scheme:dark}
+:root[data-theme="spider"] body{background-image:repeating-radial-gradient(circle at 100% 0,transparent 0 34px,rgba(255,255,255,.06) 34px 35px),repeating-conic-gradient(from 90deg at 100% 0,transparent 0 9deg,rgba(255,255,255,.06) 9deg 9.6deg);background-attachment:fixed}
+:root[data-theme="bat"] body{background-image:linear-gradient(135deg,rgba(245,197,24,.06),transparent 45%);background-attachment:fixed}
+:root[data-theme="gold"] body{background-image:radial-gradient(circle at 0 0,rgba(242,183,5,.10),transparent 50%);background-attachment:fixed}
+#lockScreen{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;padding:16px}
+#lockScreen[hidden]{display:none}
+#lockForm{width:min(360px,100%);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:10px}
+html.locked main{display:none}
 *{box-sizing:border-box}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Vazirmatn,"Segoe UI",Tahoma,system-ui,sans-serif;line-height:1.7}
@@ -51,6 +51,22 @@ input,select,textarea{width:100%;font:inherit;color:var(--ink);background:var(--
 label,.lbl{display:grid;gap:4px;font-size:.88rem;color:var(--mute)}
 label.chk{display:flex;align-items:center;gap:8px;margin:8px 0}
 label.chk input{width:22px;height:22px;min-height:0;padding:0}
+details#instBox{margin:18px 0 0;color:var(--ink)}
+#instBox>summary{font-weight:600}
+.note{color:var(--mute);font-size:.9rem;margin:4px 0}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin:10px 0;display:grid;gap:8px}
+.ph{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.plan progress{width:100%;height:10px;accent-color:var(--in)}
+.badge{font-weight:600;color:var(--out)}
+.okt{font-weight:600;color:var(--in)}
+.sec{border:1px solid var(--bd);background:var(--card);color:var(--ink);border-radius:10px;padding:10px;min-height:44px;font:inherit;cursor:pointer}
+.ph .btns{display:flex;gap:4px}
+.ph .ed{border:0;background:none;color:var(--ink);font:inherit;text-decoration:underline;cursor:pointer;min-height:44px;padding:0 10px}
+.plan .pay{border:0;border-radius:10px;padding:10px;min-height:44px;background:var(--acc);color:var(--accfg);font:inherit;font-weight:600;cursor:pointer}
+.insts{margin:0;padding:0;list-style:none}
+label.ci{display:flex;align-items:center;gap:10px;min-height:44px;color:var(--ink);font-size:.95rem}
+label.ci input{width:22px;height:22px;min-height:0;padding:0}
+#pf{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin:12px 0;display:grid;gap:10px}
 .err{color:var(--out);font-size:.88rem;min-height:0}
 .err:empty{display:none}
 input[aria-invalid="true"]{border-color:var(--out)}
@@ -79,12 +95,22 @@ textarea{height:90px;direction:ltr;font-size:.8rem;margin-top:8px}
 </style>
 </head>
 <body>
+<div id="lockScreen" role="dialog" aria-modal="true" aria-labelledby="lockT" hidden>
+  <form id="lockForm"><b id="lockT">برنامه قفله</b>
+    <label>رمز<input id="lpw" type="password" autocomplete="current-password"></label>
+    <div id="lerr" class="err" role="alert"></div>
+    <button class="add">باز کردن</button>
+  </form>
+</div>
 <main>
 <div class="top"><h1>حساب‌کتاب شخصی</h1>
 <label class="tl">تم<select id="theme">
 <option value="">خودکار (مثل گوشی)</option>
-<optgroup label="روشن"><option value="light">روشن</option><option value="ocean">اقیانوس</option><option value="sunset">غروب</option><option value="rose">رز</option><option value="sand">شن</option><option value="mint">نعنا</option></optgroup>
-<optgroup label="تاریک"><option value="dark">تاریک</option><option value="forest">جنگل</option><option value="violet">بنفش</option><option value="midnight">نیمه‌شب</option><option value="graphite">گرافیت</option><option value="amoled">سیاه خالص</option></optgroup>
+<option value="win-light">روشن ساده (مثل ویندوز)</option>
+<option value="win-dark">تاریک ساده (مثل ویندوز)</option>
+<option value="spider">عنکبوتی (قرمز و آبی تیره)</option>
+<option value="bat">خفاش (مشکی و زرد)</option>
+<option value="gold">زره (قرمز تیره و طلایی)</option>
 </select></label></div>
 <div class="bal"><small>موجودی این ماه (تومان)</small><b id="bal">۰</b></div>
 <div class="row"><div><small>درآمد</small><b class="in" id="inc">۰</b></div><div><small>خرج</small><b class="out" id="exp">۰</b></div></div>
@@ -100,6 +126,23 @@ textarea{height:90px;direction:ltr;font-size:.8rem;margin-top:8px}
   <button class="add">ثبت</button>
 </form>
 
+<details id="instBox">
+  <summary id="instSum">قسط‌ها</summary>
+  <div id="instTotals" class="note"></div>
+  <div id="plans"></div>
+  <form id="pf" novalidate>
+    <b id="pformh">قسط جدید</b>
+    <label>عنوان (مثلاً وام یا خرید)<input id="pt" autocomplete="off"></label>
+    <label>مبلغ هر قسط (تومان)<input id="pa" inputmode="numeric" autocomplete="off"></label>
+    <label>تعداد قسط‌ها<input id="pc" inputmode="numeric" autocomplete="off"></label>
+    <div class="lbl" role="group" aria-labelledby="plbl"><span id="plbl">سررسید اولین قسط</span><div class="three"><select id="pd" aria-label="روز"></select><select id="pm" aria-label="ماه"></select><select id="py" aria-label="سال"></select></div></div>
+    <label>خرجِ هر قسط با چه تاریخی ثبت بشه؟<select id="pdm"><option value="today">روزی که «پرداخت شد» رو می‌زنم</option><option value="due">روز سررسید همون قسط</option></select></label>
+    <div id="perr" class="err" role="alert"></div>
+    <button class="add" id="psave">افزودن قسط</button>
+    <button type="button" class="sec" id="pcancel" hidden>انصراف از ویرایش</button>
+  </form>
+</details>
+
 <div class="bar"><b>تراکنش‌ها</b><div class="two"><select id="fm" aria-label="ماه"></select><select id="fy" aria-label="سال"></select></div></div>
 <div id="undo" role="status"></div>
 <div id="list"></div>
@@ -109,10 +152,29 @@ textarea{height:90px;direction:ltr;font-size:.8rem;margin-top:8px}
   <p id="syncNote">داده‌ها توی یه فایل مخفی برنامه توی Drive خودت ذخیره می‌شن. برنامه بدون اینترنت کار می‌کنه و وقتی آنلاین شدی همگام می‌شه.</p>
   <div id="syncForm">
   <label>Google Client ID<input id="cid" dir="ltr" autocomplete="off"></label>
+  <label>Google Client Secret (اختیاری؛ برای همگام‌سازی بدون ورود دوباره)<input id="csec" type="password" dir="ltr" autocomplete="off"></label>
+  <p class="note">با Client Secret، برنامه یه توکن تمدید می‌گیره و دیگه هر ساعت لازم نیست وارد بشی. این توکن و رمز فقط روی همین دستگاه می‌مونن (با قفل روشن، رمزگذاری‌شده). گوگل این روش رو برای برنامه‌های وب عمومی توصیه نمی‌کنه.</p>
   <label class="chk"><input type="checkbox" id="auto"> همگام‌سازی خودکار (ورود گوگل با اولین لمس صفحه تمدید می‌شه)</label>
   <button id="cidSave" type="button">ذخیره</button><button id="syncBtn" type="button">همگام‌سازی حالا</button><button id="discBtn" type="button">قطع اتصال</button>
   </div>
   <div id="syncMsg" role="status"></div>
+</details>
+
+<details id="secBox">
+  <summary>امنیت: قفل و رمزگذاری</summary>
+  <p id="secNote"></p>
+  <div id="secOff">
+    <p>با روشن کردن قفل، داده‌های این دستگاه با رمز تو رمزگذاری می‌شن و فایل Drive هم رمزگذاری می‌شه. رمز رو فقط خودت می‌دونی و جایی ذخیره نمی‌شه. <b>اگه فراموشش کنی، هیچ‌کس نمی‌تونه داده‌های رمزگذاری‌شده رو برگردونه.</b> روی همه دستگاه‌هات همین رمز رو بذار تا همگام بشن.</p>
+    <label>رمز (حداقل ۸ حرف؛ یه جمله یا چند کلمه بهتره از عدد)<input id="sp1" type="password" autocomplete="new-password"></label>
+    <label>تکرار رمز<input id="sp2" type="password" autocomplete="new-password"></label>
+    <button id="secOn" type="button">روشن کردن قفل و رمزگذاری</button>
+  </div>
+  <div id="secOnBox" hidden>
+    <button id="secLock" type="button">قفل کن همین الان</button>
+    <label>برای خاموش کردن قفل، رمز رو وارد کن<input id="sp3" type="password" autocomplete="current-password"></label>
+    <button id="secOffBtn" type="button">خاموش کردن قفل</button>
+  </div>
+  <div id="secMsg" role="status"></div>
 </details>
 
 <details>
@@ -124,16 +186,22 @@ textarea{height:90px;direction:ltr;font-size:.8rem;margin-top:8px}
 </details>
 </main>
 <script>
-const CATS={out:["خوراک","حمل‌ونقل","قبض","خرید","تفریح","سلامت","سایر"],in:["حقوق","فروش","هدیه","سایر"]};
+const CATS={out:["خوراک","حمل‌ونقل","قبض","خرید","تفریح","سلامت","قسط","سایر"],in:["حقوق","فروش","هدیه","سایر"]};
 const $=id=>document.getElementById(id);
 const fa=n=>Number(n).toLocaleString("fa-IR");
 let items=[],type="out";
 const lj=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k)||"null");return v==null?d:v}catch(e){return d}};
 items=lj("hesab",[]);if(!Array.isArray(items))items=[];
 let dels=lj("hesab-del",[]);if(!Array.isArray(dels))dels=[];
+let plans=lj("hesab-inst",[]);if(!Array.isArray(plans))plans=[];
+let pdel=lj("hesab-idel",[]);if(!Array.isArray(pdel))pdel=[];
+let lockMeta=lj("hesab-lockmeta",null),locked=!!lockMeta,ckey=null,pass="";
 let S=lj("hesab-sync",{});if(typeof S!=="object"||!S)S={};
-const saveS=()=>{try{localStorage.setItem("hesab-sync",JSON.stringify(S))}catch(e){}};
-function persist(){try{localStorage.setItem("hesab",JSON.stringify(items));localStorage.setItem("hesab-del",JSON.stringify(dels))}catch(e){}}
+const saveS=()=>{try{const o=Object.assign({},S);if(lockMeta){delete o.tok;delete o.exp;delete o.rt;delete o.cs}localStorage.setItem("hesab-sync",JSON.stringify(o))}catch(e){}};
+function persist(){
+  if(locked)return;
+  if(lockMeta){if(ckey)flushEnc();return}
+  try{localStorage.setItem("hesab",JSON.stringify(items));localStorage.setItem("hesab-del",JSON.stringify(dels));localStorage.setItem("hesab-inst",JSON.stringify(plans));localStorage.setItem("hesab-idel",JSON.stringify(pdel))}catch(e){}}
 function save(){persist();if(typeof schedSync==="function")schedSync()}
 function g2j(gy,gm,gd){const t=[0,31,59,90,120,151,181,212,243,273,304,334];const g2=gm>2?gy+1:gy;let d=355666+365*gy+Math.floor((g2+3)/4)-Math.floor((g2+99)/100)+Math.floor((g2+399)/400)+gd+t[gm-1];let jy=-1595+33*Math.floor(d/12053);d%=12053;jy+=4*Math.floor(d/1461);d%=1461;if(d>365){jy+=Math.floor((d-1)/365);d=(d-1)%365}let jm,jd;if(d<186){jm=1+Math.floor(d/31);jd=1+d%31}else{jm=7+Math.floor((d-186)/30);jd=1+(d-186)%30}return[jy,jm,jd]}
 function j2g(jy,jm,jd){jy+=1595;let d=-355668+365*jy+Math.floor(jy/33)*8+Math.floor(((jy%33)+3)/4)+jd+(jm<7?(jm-1)*31:(jm-7)*30+186);let gy=400*Math.floor(d/146097);d%=146097;if(d>36524){gy+=100*Math.floor(--d/36524);d%=36524;if(d>=365)d++}gy+=4*Math.floor(d/1461);d%=1461;if(d>365){gy+=Math.floor((d-1)/365);d=(d-1)%365}let gd=d+1;const s=[0,31,(gy%4==0&&gy%100!=0)||gy%400==0?29:28,31,30,31,30,31,31,30,31,30,31];let gm;for(gm=0;gm<13&&gd>s[gm];gm++)gd-=s[gm];return[gy,gm,gd]}
@@ -158,17 +226,133 @@ $("amt").oninput=e=>{$("amtErr").textContent="";e.target.removeAttribute("aria-i
 const jd=i=>{const p=jOf(i);return fa(p[2])+" "+MN[p[1]-1]+(p[0]!==T[0]?" "+fa(p[0]).replace(/٬/g,""):"")};
 let undoT=null;
 const newId=()=>Date.now()*1000+Math.floor(Math.random()*1000);
-function del(i){
-  const idx=items.findIndex(z=>z.id===i.id);if(idx<0)return;
-  items.splice(idx,1);dels.push({id:i.id,t:Date.now()});save();render();
+function showUndo(text,fn){
   const u=$("undo");u.textContent="";
-  const t=document.createElement("span");t.textContent="حذف شد: "+i.cat+" "+fa(i.amount);
+  const t=document.createElement("span");t.textContent=text;
   const b=document.createElement("button");b.type="button";b.textContent="برگردون";
-  b.onclick=()=>{items.splice(Math.min(idx,items.length),0,Object.assign({},i,{id:newId()}));save();clearTimeout(undoT);u.textContent="";render()};
+  b.onclick=()=>{fn();clearTimeout(undoT);u.textContent=""};
   u.append(t,b);b.focus();
   clearTimeout(undoT);undoT=setTimeout(()=>{u.textContent=""},10000);
 }
+function del(i){
+  const idx=items.findIndex(z=>z.id===i.id);if(idx<0)return;
+  items.splice(idx,1);dels.push({id:i.id,t:Date.now()});
+  if(i.inst)setPaid(i.inst.p,i.inst.k,0);
+  save();render();
+  showUndo("حذف شد: "+i.cat+" "+fa(i.amount),()=>{
+    const n=Object.assign({},i,{id:newId()});items.splice(Math.min(idx,items.length),0,n);
+    if(n.inst)setPaid(n.inst.p,n.inst.k,n.id);save();render()});
+}
+/* ---- installments ---- */
+const todayIso=()=>{const d=new Date();return iso(d.getFullYear(),d.getMonth()+1,d.getDate())};
+const nowJ=()=>{const d=new Date();return g2j(d.getFullYear(),d.getMonth()+1,d.getDate())};
+const cmpJ=(a,b)=>a[0]-b[0]||a[1]-b[1]||a[2]-b[2];
+const dtxt=a=>fa(a[2])+" "+MN[a[1]-1]+" "+fa(a[0]).replace(/٬/g,"");
+function due(p,k){const x=p.sm-1+k,y=p.sy+Math.floor(x/12),m=x%12+1;return[y,m,Math.min(p.sd,dim(y,m))]}
+const isPaid=(p,k)=>!!(p.paid&&p.paid[k]&&p.paid[k].tx);
+const paidCount=p=>{let n=0;for(let k=0;k<p.count;k++)if(isPaid(p,k))n++;return n};
+function nextK(p){for(let k=0;k<p.count;k++)if(!isPaid(p,k))return k;return-1}
+function setPaid(pid,k,tx){const p=plans.find(z=>z.id===pid);if(!p)return;p.paid=p.paid||{};p.paid[k]={tx,t:Date.now()}}
+function payInst(p,k){
+  const id=newId();
+  items.push({id,type:"out",amount:p.amount,cat:"قسط",note:p.title+" (قسط "+fa(k+1)+" از "+fa(p.count)+")",date:p.dm==="due"?iso(...j2g(...due(p,k))):todayIso(),inst:{p:p.id,k}});
+  setPaid(p.id,k,id);save();render();
+}
+function unpayInst(p,k){
+  const tx=p.paid[k].tx,i=items.findIndex(z=>z.id===tx);
+  if(i>=0){items.splice(i,1);dels.push({id:tx,t:Date.now()})}
+  setPaid(p.id,k,0);save();render();
+}
+function delPlan(p){
+  const idx=plans.findIndex(z=>z.id===p.id);if(idx<0)return;
+  plans.splice(idx,1);pdel.push({id:p.id,t:Date.now()});if(editId===p.id)endEdit();save();render();
+  showUndo("قسط «"+p.title+"» حذف شد (تراکنش‌های پرداخت‌شده می‌مونن)",()=>{plans.splice(Math.min(idx,plans.length),0,Object.assign({},p,{id:newId()}));save();render()});
+}
+function renderInst(){
+  const box=$("plans");if(!box)return;box.textContent="";
+  const tn=nowJ(),tg=Date.now();
+  const info=plans.map(p=>{const nk=nextK(p);return{p,pc:paidCount(p),nk,nd:nk>=0?due(p,nk):null}});
+  info.sort((a,b)=>(a.nk<0)-(b.nk<0)||(a.nd&&b.nd?cmpJ(a.nd,b.nd):0));
+  let remain=0,over=0,monthN=0,monthSum=0,first=null;
+  info.forEach(x=>{
+    remain+=(x.p.count-x.pc)*x.p.amount;
+    if(x.nd){if(!first||cmpJ(x.nd,first)<0)first=x.nd;if(cmpJ(x.nd,tn)<0)over++}
+    for(let k=0;k<x.p.count;k++){if(isPaid(x.p,k))continue;const d=due(x.p,k);if(d[0]===tn[0]&&d[1]===tn[1]){monthN++;monthSum+=x.p.amount}}
+  });
+  const active=info.filter(x=>x.nk>=0).length;
+  $("instSum").textContent="قسط‌ها"+(active?" ("+fa(active)+" فعال، بعدی: "+dtxt(first)+(over?"، "+fa(over)+" دیرشده":"")+")":"");
+  $("instTotals").textContent=plans.length?"باقی‌مانده کل: "+fa(remain)+" تومان"+(monthN?" | سررسید این ماه: "+fa(monthN)+" قسط، "+fa(monthSum)+" تومان":""):"هنوز قسطی ثبت نکردی.";
+  const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+  info.forEach(({p,pc,nk,nd})=>{
+    const c=el("div","plan");
+    const h=el("div","ph");h.append(el("b",null,p.title));
+    const bt=el("div","btns");
+    const ed=el("button","ed","ویرایش");ed.type="button";ed.setAttribute("aria-label","ویرایش قسط "+p.title);ed.onclick=()=>startEdit(p);
+    const x=el("button","del","×");x.type="button";x.setAttribute("aria-label","حذف قسط "+p.title);x.onclick=()=>delPlan(p);
+    bt.append(ed,x);h.append(bt);
+    const pr=el("progress");pr.max=p.count;pr.value=pc;pr.setAttribute("aria-label","پیشرفت "+p.title);
+    const tx=el("div",null,fa(pc)+" از "+fa(p.count)+" قسط پرداخت شد. باقی‌مانده: "+fa((p.count-pc)*p.amount)+" تومان");
+    c.append(h,pr,tx);
+    if(nk>=0){
+      const l=el("div",null,"قسط بعدی ("+fa(nk+1)+"): "+dtxt(nd)+" - "+fa(p.amount)+" تومان ");
+      const g=j2g(nd[0],nd[1],nd[2]),days=Math.round((new Date(g[0],g[1]-1,g[2]).getTime()-new Date(new Date().getFullYear(),new Date().getMonth(),new Date().getDate()).getTime())/86400000);
+      if(days<0)l.append(el("span","badge","دیرشده ("+fa(-days)+" روز)"));else if(days<=7)l.append(el("span","badge",days===0?"امروز":"نزدیکه ("+fa(days)+" روز)"));
+      c.append(l);
+      const b=el("button","pay","پرداخت شد");b.type="button";b.setAttribute("aria-label","پرداخت شد: "+p.title+"، قسط "+fa(nk+1));b.onclick=()=>payInst(p,nk);c.append(b);
+    }else c.append(el("div","okt","همه قسط‌ها پرداخت شد ✓"));
+    const d=document.createElement("details"),sm2=el("summary",null,"همه قسط‌ها");d.append(sm2);
+    const ul=el("ul","insts");
+    for(let k=0;k<p.count;k++){
+      const li=document.createElement("li"),lb=el("label","ci"),cb=document.createElement("input");cb.type="checkbox";cb.checked=isPaid(p,k);
+      cb.onchange=()=>{cb.checked?payInst(p,k):unpayInst(p,k)};
+      const dd=due(p,k);lb.append(cb,document.createTextNode("قسط "+fa(k+1)+" - "+dtxt(dd)+" - "+fa(p.amount)+(isPaid(p,k)?" - پرداخت شد":(cmpJ(dd,tn)<0?" - دیرشده":""))));
+      li.append(lb);ul.append(li);
+    }
+    d.append(ul);c.append(d);box.append(c);
+  });
+}
+$("pa").oninput=e=>{const v=toEn(e.target.value);e.target.value=v?fa(v).replace(/٬/g,","):""};
+$("pc").oninput=e=>{e.target.value=toEn(e.target.value)};
+const PY=[];for(let y=T[0]-2;y<=T[0]+3;y++)PY.push([y,fa(y).replace(/٬/g,"")]);
+opts($("py"),PY,T[0]);opts($("pm"),months,T[1]);
+function fillD(d,m,y){const n=dim(+y.value,+m.value),cur=+d.value||T[2];opts(d,Array.from({length:n},(_,i)=>[i+1,fa(i+1)]),Math.min(cur,n))}
+fillD($("pd"),$("pm"),$("py"));$("pm").onchange=$("py").onchange=()=>fillD($("pd"),$("pm"),$("py"));
+let editId=null;
+const yearsW=y=>{const a=PY.slice();if(!a.some(x=>x[0]===y))a.push([y,fa(y).replace(/٬/g,"")]);return a.sort((x,z)=>x[0]-z[0])};
+function endEdit(){
+  editId=null;$("pt").value="";$("pa").value="";$("pc").value="";$("pdm").value="today";$("perr").textContent="";
+  $("pformh").textContent="قسط جدید";$("psave").textContent="افزودن قسط";$("pcancel").hidden=true;
+  opts($("py"),PY,T[0]);$("pm").value=String(T[1]);fillD($("pd"),$("pm"),$("py"));$("pd").value=String(T[2]);
+}
+function startEdit(p){
+  editId=p.id;$("pt").value=p.title;$("pa").value=fa(p.amount).replace(/٬/g,",");$("pc").value=String(p.count);
+  opts($("py"),yearsW(p.sy),p.sy);$("pm").value=String(p.sm);fillD($("pd"),$("pm"),$("py"));$("pd").value=String(p.sd);
+  $("pdm").value=p.dm==="due"?"due":"today";$("perr").textContent="";
+  $("pformh").textContent="ویرایش قسط";$("psave").textContent="ذخیره تغییرات";$("pcancel").hidden=false;
+  if($("pf").scrollIntoView)$("pf").scrollIntoView({block:"center"});$("pt").focus();
+}
+$("pcancel").onclick=()=>endEdit();
+$("pf").onsubmit=e=>{e.preventDefault();
+  const title=$("pt").value.trim(),amount=parseInt(toEn($("pa").value),10),count=parseInt($("pc").value||"0",10),er=$("perr");
+  const bad=(m,f)=>{er.textContent=m;$(f).focus()};
+  if(!title)return bad("عنوان رو بنویس.","pt");
+  if(!amount)return bad("مبلغ هر قسط رو به‌صورت عدد وارد کن.","pa");
+  if(!(count>=1&&count<=360))return bad("تعداد قسط‌ها باید بین ۱ تا ۳۶۰ باشه.","pc");
+  const f={title,amount,count,sy:+$("py").value,sm:+$("pm").value,sd:+$("pd").value,dm:$("pdm").value};
+  er.textContent="";
+  if(editId){
+    const p=plans.find(z=>z.id===editId);
+    if(!p){endEdit();return}
+    let last=-1;for(let k=0;k<p.count;k++)if(isPaid(p,k))last=k;
+    if(count<last+1)return bad("تعداد قسط‌ها نمی‌تونه کمتر از آخرین قسط پرداخت‌شده ("+fa(last+1)+") باشه.","pc");
+    Object.assign(p,f,{u:Date.now()});
+    save();endEdit();render();return;
+  }
+  plans.push(Object.assign({id:newId(),paid:{},u:0},f));
+  save();endEdit();render();$("pt").focus();
+};
 function render(){
+  if(typeof renderInst==="function")renderInst();
   const fy=+$("fy").value,fm=+$("fm").value;
   const L=items.filter(i=>{const p=jOf(i.date);return p[0]===fy&&p[1]===fm}).sort((a,b)=>b.date.localeCompare(a.date)||b.id-a.id);
   const inc=L.filter(i=>i.type==="in").reduce((s,i)=>s+i.amount,0);
@@ -193,10 +377,98 @@ $("f").onsubmit=e=>{e.preventDefault();
   const amount=parseInt(toEn($("amt").value),10);if(!amount){$("amtErr").textContent="مبلغ رو به‌صورت عدد بزرگ‌تر از صفر وارد کن.";$("amt").setAttribute("aria-invalid","true");$("amt").focus();return}
   items.push({id:newId(),type,amount,cat:$("cat").value,note:$("note").value.trim(),date:iso(...j2g(+$("dy").value,+$("dm").value,+$("dd").value))});
   save();$("amt").value="";$("note").value="";$("fy").value=$("dy").value;$("fm").value=$("dm").value;render();$("amt").focus()};
-$("ex").onclick=()=>{$("bk").value=JSON.stringify(items);$("bk").select();$("msg").textContent="متن رو کپی کن."};
-$("im").onclick=()=>{try{const a=JSON.parse($("bk").value);if(!Array.isArray(a))throw 0;
+$("ex").onclick=async()=>{
+  const data={v:2,items,plans};
+  try{
+    if(lockMeta&&pass){const sb=b64(crypto.getRandomValues(new Uint8Array(16)));const o=await encS(await derive(pass,ub64(sb)),JSON.stringify(data));
+      $("bk").value=JSON.stringify({v:3,enc:true,salt:sb,iv:o.iv,ct:o.ct});$("msg").textContent="متن پشتیبان رمزگذاری‌شده‌ست. برای وارد کردنش همین رمز لازمه."}
+    else{$("bk").value=JSON.stringify(data);$("msg").textContent="متن رو کپی کن. (رمزگذاری نشده؛ جای امن نگهش دار.)"}
+    $("bk").select();
+  }catch(e){$("msg").textContent="ساخت پشتیبان نشد."}
+};
+$("im").onclick=async()=>{try{
+  let a=JSON.parse($("bk").value),ip=[];
+  if(a&&a.enc){
+    if(!pass){$("msg").textContent="این پشتیبان رمزگذاری شده. اول قفل رو روشن کن و همون رمز رو بذار.";return}
+    try{a=JSON.parse(await decS(await derive(pass,ub64(a.salt)),a))}catch(e){$("msg").textContent="رمز این دستگاه با رمز پشتیبان فرق داره.";return}
+  }
+  if(!Array.isArray(a)){if(!a||!Array.isArray(a.items))throw 0;ip=Array.isArray(a.plans)?a.plans:[];a=a.items}
   const ids=new Set(items.map(i=>i.id));a.forEach(i=>{if(i&&i.id&&i.amount&&i.date&&!ids.has(i.id))items.push(i)});
+  const pids=new Set(plans.map(p=>p.id));ip.forEach(p=>{if(p&&p.id&&p.title&&p.count&&p.amount&&!pids.has(p.id))plans.push(p)});
   save();render();$("msg").textContent="وارد شد."}catch(e){$("msg").textContent="متن پشتیبان معتبر نیست."}};
+
+/* ---- security: lock + encryption ---- */
+const EK="hesab-enc",LK="hesab-lockmeta";
+const hasCrypto=!!(window.crypto&&crypto.subtle&&window.TextEncoder);
+const TE=hasCrypto?new TextEncoder():null,TD=hasCrypto?new TextDecoder():null;
+const b64=u=>{u=new Uint8Array(u);let t="";for(let i=0;i<u.length;i+=8192)t+=String.fromCharCode.apply(null,u.subarray(i,i+8192));return btoa(t)};
+const ub64=t=>{const b=atob(t),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u};
+async function derive(pw,salt){const km=await crypto.subtle.importKey("raw",TE.encode(pw),"PBKDF2",false,["deriveKey"]);return crypto.subtle.deriveKey({name:"PBKDF2",salt,iterations:310000,hash:"SHA-256"},km,{name:"AES-GCM",length:256},false,["encrypt","decrypt"])}
+async function encS(key,str){const iv=crypto.getRandomValues(new Uint8Array(12));const ct=await crypto.subtle.encrypt({name:"AES-GCM",iv},key,TE.encode(str));return{iv:b64(iv),ct:b64(ct)}}
+async function decS(key,o){return TD.decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:ub64(o.iv)},key,ub64(o.ct)))}
+const snapStr=()=>JSON.stringify({items,dels,plans,pdel,auth:{rt:S.rt||"",cs:S.cs||""}});
+let encQ=Promise.resolve();
+function flushEnc(){const str=snapStr(),key=ckey;encQ=encQ.then(async()=>{try{localStorage.setItem(EK,JSON.stringify(await encS(key,str)))}catch(e){}})}
+const skeys={};
+const getSyncKey=sb=>skeys[sb]||(skeys[sb]=derive(pass,ub64(sb)));
+function showLock(){document.documentElement.classList.add("locked");$("lockScreen").hidden=false;$("lpw").value="";$("lerr").textContent="";setTimeout(()=>$("lpw").focus(),0)}
+function hideLock(){document.documentElement.classList.remove("locked");$("lockScreen").hidden=true}
+function lockNow(){
+  if(!lockMeta||locked)return;
+  locked=true;items=[];dels=[];plans=[];pdel=[];ckey=null;pass="";for(const k in skeys)delete skeys[k];
+  S.tok="";S.exp=0;S.rt="";S.cs="";$("csec").value="";showLock();render();
+}
+let fails=0,waitUntil=0;
+$("lockForm").onsubmit=async e=>{e.preventDefault();
+  const er=$("lerr");
+  if(Date.now()<waitUntil){er.textContent="چند ثانیه صبر کن و دوباره امتحان کن.";return}
+  const pw=$("lpw").value;if(!pw)return;
+  let key;
+  try{key=await derive(pw,ub64(lockMeta.salt));if(await decS(key,lockMeta.check)!=="ok")throw 0}
+  catch(x){fails++;er.textContent="رمز اشتباهه.";if(fails>=5){waitUntil=Date.now()+30000;fails=0;er.textContent="۵ بار اشتباه زدی. ۳۰ ثانیه صبر کن."}$("lpw").value="";$("lpw").focus();return}
+  try{
+    let d={};const blob=lj(EK,null);if(blob)d=JSON.parse(await decS(key,blob));
+    ckey=key;pass=pw;items=d.items||[];dels=d.dels||[];plans=d.plans||[];pdel=d.pdel||[];S.rt=(d.auth&&d.auth.rt)||"";S.cs=(d.auth&&d.auth.cs)||"";$("csec").value=S.cs;
+    locked=false;fails=0;hideLock();render();
+    if(S.cid&&navigator.onLine&&(tokOK()||canRefresh()))syncNow(false);
+  }catch(x){er.textContent="داده‌ی ذخیره‌شده روی این دستگاه خراب شده. از Drive یا پشتیبان برگردون."}
+};
+function secUI(){
+  const on=!!lockMeta;$("secOff").hidden=on;$("secOnBox").hidden=!on;
+  $("secNote").textContent=!hasCrypto?"این مرورگر رمزنگاری رو پشتیبانی نمی‌کنه (برنامه باید از آدرس https باز بشه).":on?"قفل روشنه. برنامه موقع باز شدن رمز می‌خواد و بعد از ۲ دقیقه دور بودن دوباره قفل می‌شه.":"قفل خاموشه: هر کسی که گوشی یا مرورگر بازت دستش باشه، داده‌ها رو می‌بینه.";
+}
+$("secOn").onclick=async()=>{
+  const a=$("sp1").value,b=$("sp2").value,m=$("secMsg");
+  if(!hasCrypto){m.textContent="این مرورگر رمزنگاری رو پشتیبانی نمی‌کنه.";return}
+  if(a.length<8){m.textContent="رمز باید حداقل ۸ حرف باشه.";return}
+  if(a!==b){m.textContent="دو رمز یکی نیستن.";return}
+  m.textContent="در حال رمزگذاری...";
+  try{
+    const salt=crypto.getRandomValues(new Uint8Array(16)),key=await derive(a,salt);
+    const meta={v:1,salt:b64(salt),check:await encS(key,"ok")};
+    const blob=await encS(key,snapStr());
+    if(JSON.parse(await decS(key,blob)).items.length!==items.length)throw new Error("verify");
+    localStorage.setItem(LK,JSON.stringify(meta));localStorage.setItem(EK,JSON.stringify(blob));
+    ["hesab","hesab-del","hesab-inst","hesab-idel"].forEach(k=>localStorage.removeItem(k));
+    lockMeta=meta;ckey=key;pass=a;saveS();$("sp1").value="";$("sp2").value="";secUI();
+    m.textContent="قفل روشن شد و داده‌های این دستگاه رمزگذاری شدن."+(S.cid?" «همگام‌سازی حالا» رو بزن تا فایل Drive هم رمزگذاری بشه.":"");
+  }catch(x){m.textContent="رمزگذاری نشد ("+x.message+"). چیزی عوض نشد."}
+};
+$("secLock").onclick=lockNow;
+$("secOffBtn").onclick=async()=>{
+  const pw=$("sp3").value,m=$("secMsg");
+  try{const key=await derive(pw,ub64(lockMeta.salt));if(await decS(key,lockMeta.check)!=="ok")throw 0}catch(x){m.textContent="رمز اشتباهه.";return}
+  try{localStorage.setItem("hesab",JSON.stringify(items));localStorage.setItem("hesab-del",JSON.stringify(dels));localStorage.setItem("hesab-inst",JSON.stringify(plans));localStorage.setItem("hesab-idel",JSON.stringify(pdel))}catch(x){m.textContent="ذخیره نشد؛ قفل روشن موند.";return}
+  localStorage.removeItem(LK);localStorage.removeItem(EK);lockMeta=null;ckey=null;pass=pw;saveS();$("sp3").value="";secUI();
+  m.textContent="قفل خاموش شد؛ داده‌ها دیگه رمزگذاری نیستن."+(S.cid?" تا برنامه بازه «همگام‌سازی حالا» رو بزن تا فایل Drive هم از حالت رمزگذاری دربیاد، وگرنه بعد از بستن برنامه نمی‌تونه بخونتش.":"");
+};
+let hideT=0;
+document.addEventListener("visibilitychange",()=>{
+  if(!lockMeta||locked)return;
+  if(document.visibilityState==="hidden")hideT=Date.now();
+  else if(hideT&&Date.now()-hideT>120000){hideT=0;lockNow()}
+});
+secUI();if(lockMeta){locked=true;showLock()}
 
 /* ---- Drive sync ---- */
 const SC="https://www.googleapis.com/auth/drive.appdata",FN="hesab-data.json";
@@ -209,6 +481,14 @@ function merge(rem){
   const im=new Map();[].concat(items,Array.isArray(rem.items)?rem.items:[]).forEach(i=>{if(i&&i.id&&i.amount&&i.date&&!im.has(i.id))im.set(i.id,i)});
   dm.forEach((_,id)=>im.delete(id));
   items=[...im.values()];dels=[...dm.values()];
+  const pm2=new Map();[].concat(pdel,Array.isArray(rem.pdel)?rem.pdel:[]).forEach(d=>{if(!d||!d.id)return;const o=pm2.get(d.id);if(!o||d.t>o.t)pm2.set(d.id,d)});
+  const pm=new Map();[].concat(plans,Array.isArray(rem.plans)?rem.plans:[]).forEach(p=>{
+    if(!p||!p.id||!p.title||!p.count||!p.amount)return;
+    const o=pm.get(p.id);if(!o){pm.set(p.id,JSON.parse(JSON.stringify(p)));return}
+    if((p.u||0)>(o.u||0)){const keep=o.paid;Object.assign(o,JSON.parse(JSON.stringify(p)));o.paid=keep}
+    o.paid=o.paid||{};const b=p.paid||{};for(const k in b){if(!o.paid[k]||b[k].t>o.paid[k].t)o.paid[k]=b[k]}});
+  pm2.forEach((_,id)=>pm.delete(id));
+  plans=[...pm.values()];pdel=[...pm2.values()];
 }
 function loadGIS(){return new Promise((res,rej)=>{
   if(window.google&&google.accounts&&google.accounts.oauth2)return res();
@@ -220,9 +500,47 @@ function ensureClient(){
     callback:r=>{const w=tcWait;tcWait=null;if(r.error){w&&w.rej(new Error(r.error));return}S.tok=r.access_token;S.exp=Date.now()+(+r.expires_in||3600)*1000;S.ok=true;saveS();w&&w.res(S.tok)},
     error_callback:e=>{const w=tcWait;tcWait=null;w&&w.rej(new Error((e&&e.type)||"popup"))}});
 }
+const TOK_URL="https://oauth2.googleapis.com/token";
+const canRefresh=()=>!!(S.rt&&S.cs&&S.cid);
+let warnNoRt=false;
+async function tokenPost(params){
+  const r=await fetch(TOK_URL,{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(params).toString()});
+  let j={};try{j=await r.json()}catch(e){}
+  if(!r.ok)throw Object.assign(new Error(j.error||("http "+r.status)),{code:j.error});
+  return j;
+}
+async function refreshAccess(){
+  const j=await tokenPost({client_id:S.cid,client_secret:S.cs,refresh_token:S.rt,grant_type:"refresh_token"});
+  S.tok=j.access_token;S.exp=Date.now()+(+j.expires_in||3600)*1000;saveS();return S.tok;
+}
+async function codeLogin(){
+  await loadGIS();
+  return new Promise((res,rej)=>{
+    const c=google.accounts.oauth2.initCodeClient({client_id:S.cid,scope:SC,ux_mode:"popup",
+      callback:async r=>{
+        if(r.error)return rej(new Error(r.error));
+        try{
+          const j=await tokenPost({code:r.code,client_id:S.cid,client_secret:S.cs,redirect_uri:"postmessage",grant_type:"authorization_code"});
+          S.tok=j.access_token;S.exp=Date.now()+(+j.expires_in||3600)*1000;S.ok=true;
+          if(j.refresh_token)S.rt=j.refresh_token;else warnNoRt=true;
+          saveS();persist();res(S.tok);
+        }catch(e){rej(e)}
+      },
+      error_callback:e=>rej(new Error((e&&e.type)||"popup"))});
+    c.requestCode();
+  });
+}
 async function getToken(interactive){
   if(tokOK())return S.tok;
+  if(canRefresh()){
+    try{return await refreshAccess()}
+    catch(e){
+      if(e.code==="invalid_grant"){S.rt="";saveS();persist();if(!interactive)throw new Error("relogin")}
+      else throw(e&&e.name==="TypeError")?new Error("offline"):e;
+    }
+  }
   if(!interactive)throw new Error("need-login");
+  if(S.cs)return codeLogin();
   await loadGIS();ensureClient();
   return new Promise((res,rej)=>{tcWait={res,rej};tc.requestAccessToken(S.ok?{prompt:""}:{})});
 }
@@ -242,33 +560,46 @@ async function upload(id,data,tok){
   const r=await dr("https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&fields=id",{method:"POST",headers:{"Content-Type":"multipart/related; boundary="+b},body:mp},tok);
   return (await r.json()).id}
 async function syncNow(interactive){
+  if(locked)return;
   if(!S.cid){sm("اول Client ID رو وارد کن.");return}
   if(!navigator.onLine){pending=true;sm("آفلاینی. وقتی آنلاین بشی همگام می‌شه.");return}
   if(busy)return;busy=true;sm("در حال همگام‌سازی...");
   try{
     const tok=await getToken(interactive);
     const id=await findFile(tok);
-    let rem={items:[],del:[]};
-    if(id){const r=await dr("https://www.googleapis.com/drive/v3/files/"+id+"?alt=media",{},tok);try{rem=await r.json()}catch(e){}}
+    let rem={items:[],del:[]},rsalt=null;
+    if(id){
+      const r=await dr("https://www.googleapis.com/drive/v3/files/"+id+"?alt=media",{},tok);let j={};try{j=await r.json()}catch(e){}
+      if(j&&j.enc){
+        if(!pass)throw new Error("enc-nopass");
+        rsalt=j.salt;
+        try{rem=JSON.parse(await decS(await getSyncKey(rsalt),j))}catch(e){throw new Error("badpass")}
+      }else rem=j||rem;
+    }
     merge(rem||{});persist();render();
-    await upload(id,{v:1,items,del:dels},tok);
+    let payload={v:2,items,del:dels,plans,pdel};
+    if(lockMeta){const sb=rsalt||b64(crypto.getRandomValues(new Uint8Array(16)));const o=await encS(await getSyncKey(sb),JSON.stringify(payload));payload={v:3,enc:true,salt:sb,iv:o.iv,ct:o.ct}}
+    await upload(id,payload,tok);
     pending=false;S.last=Date.now();saveS();
-    sm("همگام شد ("+new Date(S.last).toLocaleTimeString("fa-IR")+")");
+    sm("همگام شد ("+new Date(S.last).toLocaleTimeString("fa-IR")+")"+(warnNoRt?". ولی گوگل توکن تمدید نداد؛ هر ساعت باید دوباره وارد بشی. دسترسی برنامه رو از تنظیمات امنیتی حساب گوگل حذف کن و دوباره وارد شو.":""));warnNoRt=false;
   }catch(e){
     pending=true;
-    sm(e.message==="need-login"?"برای همگام‌سازی روی «همگام‌سازی حالا» بزن.":e.message==="offline"?"اتصال به گوگل برقرار نشد. بعداً دوباره تلاش می‌شه.":"همگام‌سازی نشد ("+e.message+"). تغییرات روی دستگاه امنه.");
+    sm(e.message==="relogin"?"ورود گوگل منقضی شده. روی «همگام‌سازی حالا» بزن و دوباره وارد شو.":e.message==="invalid_client"?"Client ID یا Client Secret اشتباهه.":e.message==="enc-nopass"?"فایل Drive رمزگذاریه. قفل رو روشن کن و همون رمز رو بذار. چیزی عوض نشد.":e.message==="badpass"?"رمز این دستگاه با رمز فایل Drive فرق داره. چیزی عوض نشد.":e.message==="need-login"?"برای همگام‌سازی روی «همگام‌سازی حالا» بزن.":e.message==="offline"?"اتصال به گوگل برقرار نشد. بعداً دوباره تلاش می‌شه.":"همگام‌سازی نشد ("+e.message+"). تغییرات روی دستگاه امنه.");
   }finally{busy=false}
 }
 function schedSync(){
-  if(!S.cid||isNative||S.auto===false)return;
+  if(!S.cid||isNative||S.auto===false||locked)return;
   pending=true;clearTimeout(syncT);
-  syncT=setTimeout(()=>{if(navigator.onLine&&tokOK())syncNow(false);else if(!navigator.onLine)sm("آفلاینی. تغییرات ذخیره شد و بعداً همگام می‌شه.");else sm("برای همگام‌سازی روی «همگام‌سازی حالا» بزن.")},2000)}
+  syncT=setTimeout(()=>{if(navigator.onLine&&(tokOK()||canRefresh()))syncNow(false);else if(!navigator.onLine)sm("آفلاینی. تغییرات ذخیره شد و بعداً همگام می‌شه.");else sm("برای همگام‌سازی روی «همگام‌سازی حالا» بزن.")},2000)}
 if(isNative){$("syncForm").style.display="none";$("syncNote").textContent="همگام‌سازی با Drive فقط توی نسخه وب (نصب‌شده از Chrome یا Edge) کار می‌کنه، نه توی این APK. از پشتیبان‌گیری دستی استفاده کن."}
 else{
-  $("cid").value=S.cid||"";
-  $("cidSave").onclick=()=>{if(S.cid!==$("cid").value.trim()){tc=null;S.ok=false;S.tok="";S.exp=0}S.cid=$("cid").value.trim();saveS();sm(S.cid?"ذخیره شد. حالا «همگام‌سازی حالا» رو بزن.":"Client ID پاک شد.")};
-  $("syncBtn").onclick=()=>{if(S.cid!==$("cid").value.trim()){tc=null;S.ok=false;S.tok="";S.exp=0}S.cid=$("cid").value.trim();saveS();lastTry=Date.now();syncNow(true)};
-  $("discBtn").onclick=()=>{S.tok="";S.exp=0;saveS();sm("قطع شد. داده‌های روی این دستگاه سر جاشونن.")};
+  $("cid").value=S.cid||"";$("csec").value=S.cs||"";
+  const readCreds=()=>{const c=$("cid").value.trim(),k=$("csec").value.trim();
+    if(S.cid!==c||(S.cs||"")!==k){tc=null;S.ok=false;S.tok="";S.exp=0;S.rt=""}
+    S.cid=c;S.cs=k;saveS();persist()};
+  $("cidSave").onclick=()=>{readCreds();sm(S.cid?"ذخیره شد. حالا «همگام‌سازی حالا» رو بزن.":"Client ID پاک شد.")};
+  $("syncBtn").onclick=()=>{readCreds();lastTry=Date.now();syncNow(true)};
+  $("discBtn").onclick=()=>{S.tok="";S.exp=0;S.rt="";saveS();persist();sm("قطع شد. داده‌های روی این دستگاه سر جاشونن. برای لغو کامل دسترسی، برنامه رو از تنظیمات امنیتی حساب گوگلت هم حذف کن.")};
   window.addEventListener("online",()=>{if(S.cid&&pending)syncNow(false)});
   S.auto=S.auto!==false;$("auto").checked=S.auto;
   $("auto").onchange=()=>{S.auto=$("auto").checked;saveS();sm(S.auto?"خودکار روشن شد.":"خودکار خاموش شد؛ فقط با دکمه همگام می‌شه.")};
@@ -276,15 +607,15 @@ else{
   function preload(){if(S.cid&&navigator.onLine)loadGIS().catch(()=>{})}
   preload();window.addEventListener("online",preload);
   document.addEventListener("pointerdown",()=>{
-    if(!S.auto||!S.cid||!S.ok||busy||tokOK()||!navigator.onLine||!stale())return;
+    if(locked||!S.auto||!S.cid||!S.ok||busy||tokOK()||canRefresh()||!navigator.onLine||!stale())return;
     if(Date.now()-lastTry<60000)return;
     lastTry=Date.now();syncNow(true);
   },true);
-  const tick=()=>{if(S.auto&&S.cid&&navigator.onLine&&tokOK()&&!busy)syncNow(false)};
+  const tick=()=>{if(S.auto&&S.cid&&navigator.onLine&&(tokOK()||canRefresh())&&!busy)syncNow(false)};
   setInterval(tick,5*60000);
   document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")tick()});
 
-  if(S.cid&&navigator.onLine&&tokOK())syncNow(false);
+  if(S.cid&&navigator.onLine&&(tokOK()||canRefresh()))syncNow(false);
 }
 function applyTheme(v){const r=document.documentElement;if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");
   const c=getComputedStyle(r).getPropertyValue("--bg").trim();const m=document.querySelector('meta[name="theme-color"]');if(m&&c)m.setAttribute("content",c)}
