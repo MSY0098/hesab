@@ -49,6 +49,8 @@ form{background:var(--card);border:1px solid var(--line);border-radius:12px;padd
 input,select,textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:10px;min-height:44px}
 ::placeholder{color:var(--mute);opacity:1}
 label,.lbl{display:grid;gap:4px;font-size:.88rem;color:var(--mute)}
+label.chk{display:flex;align-items:center;gap:8px;margin:8px 0}
+label.chk input{width:22px;height:22px;min-height:0;padding:0}
 .err{color:var(--out);font-size:.88rem;min-height:0}
 .err:empty{display:none}
 input[aria-invalid="true"]{border-color:var(--out)}
@@ -106,6 +108,7 @@ textarea{height:90px;direction:ltr;font-size:.8rem;margin-top:8px}
   <p id="syncNote">داده‌ها توی یه فایل مخفی برنامه توی Drive خودت ذخیره می‌شن. برنامه بدون اینترنت کار می‌کنه و وقتی آنلاین شدی همگام می‌شه.</p>
   <div id="syncForm">
   <label>Google Client ID<input id="cid" dir="ltr" autocomplete="off"></label>
+  <label class="chk"><input type="checkbox" id="auto"> همگام‌سازی خودکار (ورود گوگل با اولین لمس صفحه تمدید می‌شه)</label>
   <button id="cidSave" type="button">ذخیره</button><button id="syncBtn" type="button">همگام‌سازی حالا</button><button id="discBtn" type="button">قطع اتصال</button>
   </div>
   <div id="syncMsg" role="status"></div>
@@ -198,7 +201,7 @@ $("im").onclick=()=>{try{const a=JSON.parse($("bk").value);if(!Array.isArray(a))
 const SC="https://www.googleapis.com/auth/drive.appdata",FN="hesab-data.json";
 const isNative=!!(window.Capacitor&&(window.Capacitor.isNativePlatform?window.Capacitor.isNativePlatform():true));
 const sm=t=>{$("syncMsg").textContent=t};
-let busy=false,pending=false,syncT=null;
+let busy=false,pending=false,syncT=null,lastTry=0;
 const tokOK=()=>!!S.tok&&Date.now()<(S.exp||0)-60000;
 function merge(rem){
   const dm=new Map();[].concat(dels,Array.isArray(rem.del)?rem.del:[]).forEach(d=>{if(!d||!d.id)return;const o=dm.get(d.id);if(!o||d.t>o.t)dm.set(d.id,d)});
@@ -209,16 +212,18 @@ function merge(rem){
 function loadGIS(){return new Promise((res,rej)=>{
   if(window.google&&google.accounts&&google.accounts.oauth2)return res();
   const e=document.createElement("script");e.src="https://accounts.google.com/gsi/client";e.onload=()=>res();e.onerror=()=>rej(new Error("offline"));document.head.append(e)})}
+let tc=null,tcWait=null;
+function ensureClient(){
+  if(tc)return;
+  tc=google.accounts.oauth2.initTokenClient({client_id:S.cid,scope:SC,
+    callback:r=>{const w=tcWait;tcWait=null;if(r.error){w&&w.rej(new Error(r.error));return}S.tok=r.access_token;S.exp=Date.now()+(+r.expires_in||3600)*1000;S.ok=true;saveS();w&&w.res(S.tok)},
+    error_callback:e=>{const w=tcWait;tcWait=null;w&&w.rej(new Error((e&&e.type)||"popup"))}});
+}
 async function getToken(interactive){
   if(tokOK())return S.tok;
   if(!interactive)throw new Error("need-login");
-  await loadGIS();
-  return new Promise((res,rej)=>{
-    const c=google.accounts.oauth2.initTokenClient({client_id:S.cid,scope:SC,
-      callback:r=>{if(r.error)return rej(new Error(r.error));S.tok=r.access_token;S.exp=Date.now()+(+r.expires_in||3600)*1000;saveS();res(S.tok)},
-      error_callback:e=>rej(new Error((e&&e.type)||"popup"))});
-    c.requestAccessToken();
-  });
+  await loadGIS();ensureClient();
+  return new Promise((res,rej)=>{tcWait={res,rej};tc.requestAccessToken(S.ok?{prompt:""}:{})});
 }
 async function dr(url,opt,tok){
   const o=Object.assign({},opt);o.headers=Object.assign({},opt&&opt.headers,{Authorization:"Bearer "+tok});
@@ -254,16 +259,30 @@ async function syncNow(interactive){
   }finally{busy=false}
 }
 function schedSync(){
-  if(!S.cid||isNative)return;
+  if(!S.cid||isNative||S.auto===false)return;
   pending=true;clearTimeout(syncT);
   syncT=setTimeout(()=>{if(navigator.onLine&&tokOK())syncNow(false);else if(!navigator.onLine)sm("آفلاینی. تغییرات ذخیره شد و بعداً همگام می‌شه.");else sm("برای همگام‌سازی روی «همگام‌سازی حالا» بزن.")},2000)}
 if(isNative){$("syncForm").style.display="none";$("syncNote").textContent="همگام‌سازی با Drive فقط توی نسخه وب (نصب‌شده از Chrome یا Edge) کار می‌کنه، نه توی این APK. از پشتیبان‌گیری دستی استفاده کن."}
 else{
   $("cid").value=S.cid||"";
-  $("cidSave").onclick=()=>{S.cid=$("cid").value.trim();saveS();sm(S.cid?"ذخیره شد. حالا «همگام‌سازی حالا» رو بزن.":"Client ID پاک شد.")};
-  $("syncBtn").onclick=()=>{S.cid=$("cid").value.trim();saveS();syncNow(true)};
+  $("cidSave").onclick=()=>{if(S.cid!==$("cid").value.trim()){tc=null;S.ok=false;S.tok="";S.exp=0}S.cid=$("cid").value.trim();saveS();sm(S.cid?"ذخیره شد. حالا «همگام‌سازی حالا» رو بزن.":"Client ID پاک شد.")};
+  $("syncBtn").onclick=()=>{if(S.cid!==$("cid").value.trim()){tc=null;S.ok=false;S.tok="";S.exp=0}S.cid=$("cid").value.trim();saveS();lastTry=Date.now();syncNow(true)};
   $("discBtn").onclick=()=>{S.tok="";S.exp=0;saveS();sm("قطع شد. داده‌های روی این دستگاه سر جاشونن.")};
   window.addEventListener("online",()=>{if(S.cid&&pending)syncNow(false)});
+  S.auto=S.auto!==false;$("auto").checked=S.auto;
+  $("auto").onchange=()=>{S.auto=$("auto").checked;saveS();sm(S.auto?"خودکار روشن شد.":"خودکار خاموش شد؛ فقط با دکمه همگام می‌شه.")};
+  const stale=()=>pending||Date.now()-(S.last||0)>5*60000;
+  function preload(){if(S.cid&&navigator.onLine)loadGIS().catch(()=>{})}
+  preload();window.addEventListener("online",preload);
+  document.addEventListener("pointerdown",()=>{
+    if(!S.auto||!S.cid||!S.ok||busy||tokOK()||!navigator.onLine||!stale())return;
+    if(Date.now()-lastTry<60000)return;
+    lastTry=Date.now();syncNow(true);
+  },true);
+  const tick=()=>{if(S.auto&&S.cid&&navigator.onLine&&tokOK()&&!busy)syncNow(false)};
+  setInterval(tick,5*60000);
+  document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")tick()});
+
   if(S.cid&&navigator.onLine&&tokOK())syncNow(false);
 }
 function applyTheme(v){const r=document.documentElement;if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");
